@@ -1,0 +1,33 @@
+{
+ "E": {
+  "m2": 60,
+  "ticket": 110,
+  "iva": 0.16,
+  "costo_insumos": 0.3,
+  "comision": 0.03,
+  "personal": 4,
+  "sueldo": 12700,
+  "carga": 1.35,
+  "otros": 20000,
+  "dias": 30
+ },
+ "pesos": {
+  "demanda": 0.25,
+  "publico": 0.25,
+  "renta": 0.15,
+  "competencia": 0.075,
+  "hueco": 0.075,
+  "cambio": 0.1,
+  "supervivencia": 0.05,
+  "seguridad": 0.05
+ },
+ "n_zonas": 1139,
+ "n_viables": 178,
+ "pesos_presion": {
+  "directa": 0.3,
+  "saturacion": 0.25,
+  "fuertes": 0.15,
+  "sustitutos": 0.15,
+  "cierres": 0.15
+ }
+}

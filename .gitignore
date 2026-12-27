@@ -1,0 +1,5 @@
+.env
+.env.*
+# Datos directos de Google Maps: sus términos no permiten redistribuirlos
+resultados/google_*.json
+__pycache__/

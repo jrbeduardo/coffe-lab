@@ -1,0 +1,46 @@
+{
+ "red (articulo)|3 pliegues": {
+  "exactitud": 0.8015873015873016,
+  "balanceada": 0.7744296639033482,
+  "auc_en_proceso": 0.938124473335741,
+  "ap": 0.7586624645722833
+ },
+ "red (articulo)|espacial": {
+  "exactitud": 0.7857142857142857,
+  "balanceada": 0.7435624317203264,
+  "auc_en_proceso": 0.8220777657397376,
+  "ap": 0.6032642824751732
+ },
+ "bosque|3 pliegues": {
+  "exactitud": 0.873015873015873,
+  "balanceada": 0.8444484608958293,
+  "auc_en_proceso": 0.9442638738413386,
+  "ap": 0.8182729724703212
+ },
+ "bosque|espacial": {
+  "exactitud": 0.8293650793650794,
+  "balanceada": 0.7756538782854573,
+  "auc_en_proceso": 0.889370410497171,
+  "ap": 0.7048055235265748
+ },
+ "logistica|3 pliegues": {
+  "exactitud": 0.8611111111111112,
+  "balanceada": 0.8544510314247157,
+  "auc_en_proceso": 0.9418562657999278,
+  "ap": 0.800638420938967
+ },
+ "logistica|espacial": {
+  "exactitud": 0.8015873015873016,
+  "balanceada": 0.7772917871602081,
+  "auc_en_proceso": 0.8770916094859756,
+  "ap": 0.6936579525800551
+ },
+ "solo cercania": {
+  "auc_en_proceso": 0.938365234139882
+ },
+ "clases": [
+  80,
+  133,
+  39
+ ]
+}
